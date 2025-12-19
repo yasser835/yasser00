@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Moderno</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"> <!-- Fonte moderna -->
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Portfólio Tech</div>
+            <ul>
+                <li><a href="#hero">Início</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#skills">Habilidades</a></li>
+                <li><a href="#availability">Disponibilidade</a></li>
+                <li><a href="#projects">Projetos</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <div class="hero-content">
+            <h1>Olá, sou Yasser</h1>
+            <p>Desenvolvedor em processo de aprendizado | Inovador  | Solucionador de Problemas</p>
+            <a href="#projects" class="btn">Explorar Projetos</a>
+        </div>
+        <div class="hero-bg"></div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>Sobre Mim</h2>
+            <p>Apaixonado por código e criatividade. Busco Transformar ideias em aplicações funcionais e elegantes. Procuro por mais experiência em desenvolvimento web e mobile, busco sempre aprender e inovar.</p>
+            <img src="https://via.placeholder.com/300x300?text=Sua+Foto" alt="Foto de perfil" class="profile-img">
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Habilidades</h2>
+            <div class="skills-grid">
+                <div class="skill">
+                    <span>HTML</span>
+                    <div class="progress-bar"><div class="progress" style="width: 95%;"></div></div>
+                </div>
+                <div class="skill">
+                    <span>CSS</span>
+                    <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                </div>
+                <div class="skill">
+                    <span>JavaScript</span>
+                    <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                </div>
+                
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="availability">
+        <div class="container">
+            <h2>Disponibilidade</h2>
+            <p>Estou disponível para projetos freelance. Aqui está minha agenda típica:</p>
+            <table class="availability-table">
+                <thead>
+                    <tr>
+                        <th>Dia</th>
+                        <th>Manhã (9h-12h)</th>
+                        <th>Tarde (13h-17h)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Segunda</td>
+                        <td class="available">Disponível</td>
+                        <td class="busy">Ocupado</td>
+                    </tr>
+                    <tr>
+                        <td>Terça</td>
+                        <td class="available">Disponível</td>
+                        <td class="available">Disponível</td>
+                    </tr>
+                    <tr>
+                        <td>Quarta</td>
+                        <td class="busy">Ocupado</td>
+                        <td class="available">Disponível</td>
+                    </tr>
+                    <tr>
+                        <td>Quinta</td>
+                        <td class="available">Disponível</td>
+                        <td class="busy">Ocupado</td>
+                    </tr>
+                    <tr>
+                        <td>Sexta</td>
+                        <td class="available">Disponível</td>
+                        <td class="available">Disponível</td>
+                    </tr>
+                    <tr>
+                        <td>Sábado</td>
+                        <td class="available">Disponível</td>
+                        <td class="available">Disponível</td>
+                    </tr>
+                    <tr>
+                        <td>Domingo</td>
+                        <td class="busy">Ocupado</td>
+                        <td class="busy">Ocupado</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Projetos Recentes</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/400x250?text=Projeto+1" alt="Projeto 1">
+                    <h3>Dashboard Interativo</h3>
+                    <p>Interface responsiva para análise de dados, usando React e D3.js.</p>
+                    <a href="#" class="btn">Ver Detalhes</a>
+                </div>
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/400x250?text=Projeto+2" alt="Projeto 2">
+                    <h3>API RESTful</h3>
+                    <p>Backend para e-commerce, desenvolvido com Node.js e MongoDB.</p>
+                    <a href="#" class="btn">Ver Detalhes</a>
+                </div>
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/400x250?text=Projeto+3" alt="Projeto 3">
+                    <h3>App de Tarefas</h3>
+                    <p>Aplicativo mobile para produtividade, com Flutter.</p>
+                    <a href="#" class="btn">Ver Detalhes</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contato</h2>
+            <p>Vamos conversar sobre seu projeto!</p>
+            <form>
+                <input type="text" placeholder="Nome" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Mensagem" required></textarea>
+                <button type="submit" class="btn">Enviar</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Yasser lourenço Muchanga. <br>
+        Email: yasser.muchanga@gmail.com</p>
+    </footer>
+</body>
+</html>
